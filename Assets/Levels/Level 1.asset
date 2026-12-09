@@ -12,13 +12,65 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77f2ab006ef65dc47817b1f6f454c2ea, type: 3}
   m_Name: Level 1
   m_EditorClassIdentifier: Assembly-CSharp-Editor::Level
+  songName: Level 1
+  songOffset: 0
+  songBpm: 105
+  lastBeat: 300
   csv: {fileID: 4900000, guid: f97672e62e0899b4bb1916e88c106365, type: 3}
   orbs:
   - beatsFromStart: 1
-    type: 0
+    type: 1
     xCoordinate: 0
-    yCoordinate: 0.3344
+    yCoordinate: 0.1
   - beatsFromStart: 2
     type: 0
+    xCoordinate: 0.1
+    yCoordinate: 0.1
+  - beatsFromStart: 3
+    type: 1
+    xCoordinate: 0.2
+    yCoordinate: 0.1
+  - beatsFromStart: 4
+    type: 0
+    xCoordinate: 0.3
+    yCoordinate: 0.1
+  - beatsFromStart: 5
+    type: 1
+    xCoordinate: 0.4
+    yCoordinate: 0.1
+  - beatsFromStart: 6
+    type: 0
+    xCoordinate: 0.5
+    yCoordinate: 0.1
+  - beatsFromStart: 7
+    type: 1
+    xCoordinate: 0.6
+    yCoordinate: 0.1
+  - beatsFromStart: 8
+    type: 0
+    xCoordinate: 0.7
+    yCoordinate: 0.1
+  - beatsFromStart: 9
+    type: 1
+    xCoordinate: 0.8
+    yCoordinate: 0.1
+  - beatsFromStart: 10
+    type: 1
+    xCoordinate: 0.9
+    yCoordinate: 0.1
+  - beatsFromStart: 11
+    type: 0
     xCoordinate: 1
-    yCoordinate: 1
+    yCoordinate: 0.1
+  - beatsFromStart: 12
+    type: 1
+    xCoordinate: 0
+    yCoordinate: 0.2
+  - beatsFromStart: 13
+    type: 0
+    xCoordinate: 0.1
+    yCoordinate: 0.2
+  - beatsFromStart: 14
+    type: 1
+    xCoordinate: 0.2
+    yCoordinate: 0.2

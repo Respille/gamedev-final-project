@@ -17,7 +17,7 @@ public class MusicPlayer : MonoBehaviour
     private AudioSource audioSource;
     private readonly Dictionary<string, AudioClip> songDict = new();
 
-    public void PlaySong(string songName, int secondsOffset)
+    public void PlaySong(string songName, float secondsOffset)
     {
         audioSource.clip = songDict[songName];
         audioSource.time = secondsOffset; // starting time

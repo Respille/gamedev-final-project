@@ -12,6 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 77f2ab006ef65dc47817b1f6f454c2ea, type: 3}
   m_Name: Level 2
   m_EditorClassIdentifier: Assembly-CSharp-Editor::Level
+  songName: Level 2
+  songOffset: 0
+  songBpm: 147
+  lastBeat: 400
   csv: {fileID: 4900000, guid: 6f9f4bbdc1eadf14ba29b366efc9bc56, type: 3}
   orbs:
   - beatsFromStart: 1
