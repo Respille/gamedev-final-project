@@ -45,8 +45,6 @@ public class LevelPlayer : MonoBehaviour
             // assumes only one orb spawns per beat
             orbDict[orb.beatsFromStart] = orb;
         }
-
-        Invoke(nameof(StartLevel), 3f);
     }
 
     private void StartLevel()
@@ -78,5 +76,15 @@ public class LevelPlayer : MonoBehaviour
         Vector3 pos = GroundInfoManager.GetCoordsFromNormalized(normX, normZ);
         pos.y = orbSpawnY;
         Instantiate(prefab, pos, Quaternion.identity);
+    }
+
+    private void OnEnable()
+    {
+        EventSystem.LevelStartEvent += StartLevel;
+    }
+
+    private void OnDisable()
+    {
+        EventSystem.LevelStartEvent -= StartLevel;
     }
 }

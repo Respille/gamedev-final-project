@@ -13,13 +13,13 @@ public class WeaponText : MonoBehaviour
 
     private void OnEnable()
     {
-        EventSystem.LevelStartEvent += UpdateText;
+        EventSystem.LevelEnterEvent += UpdateText;
         EventSystem.WeaponChangeEvent += UpdateText;
     }
 
     private void OnDisable()
     {
-        EventSystem.LevelStartEvent -= UpdateText;
+        EventSystem.LevelEnterEvent -= UpdateText;
         EventSystem.WeaponChangeEvent -= UpdateText;
     }
 

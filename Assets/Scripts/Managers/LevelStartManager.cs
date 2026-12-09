@@ -2,7 +2,15 @@ using UnityEngine;
 
 public class LevelStartManager : MonoBehaviour
 {
-    void Start()
+    [SerializeField] private float startDelay = 3f;
+
+    private void Start()
+    {
+        EventSystem.InvokeLevelEnter();
+        Invoke(nameof(InvokeLevelStart), startDelay);
+    }
+
+    private void InvokeLevelStart()
     {
         EventSystem.InvokeLevelStart();
     }
