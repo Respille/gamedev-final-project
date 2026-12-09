@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -41,6 +42,11 @@ public class Player : MonoBehaviour
         instance = this;
     }
 
+    private void OnDisable()
+    {
+        instance = null;
+    }
+
     private void Start()
     {
         animator = GetComponent<Animator>();
@@ -53,11 +59,6 @@ public class Player : MonoBehaviour
         {
             ToggleGunInAnimator();
         }
-    }
-
-    private void OnDisable()
-    {
-        instance = null;
     }
 
     private void Update()
@@ -81,13 +82,13 @@ public class Player : MonoBehaviour
         {
             currentWeapon = Weapon.Gun;
             animator.SetTrigger(SwitchToGunHash);
-            ToggleSwordInAnimator();
+            ToggleGunInAnimator();
         }
         else
         {
             currentWeapon = Weapon.Sword;
             animator.SetTrigger(SwitchToSwordHash);
-            ToggleGunInAnimator();
+            ToggleSwordInAnimator();
         }
         EventSystem.InvokeWeaponChange();
     }
@@ -112,7 +113,20 @@ public class Player : MonoBehaviour
 
     private void ToggleGunInAnimator()
     {
-        animator.SetBool(IsHoldingGunHash, false);
-        animator.SetBool(IsHoldingSwordHash, true);
+        animator.SetBool(IsHoldingSwordHash, false);
+        animator.SetBool(IsHoldingGunHash, true);
+    }
+
+    private void PrintAnimatorState()
+    {
+        var stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+        if (stateInfo.IsName("Holding Gun"))
+        {
+            print("Current State: Holding Gun");
+        }
+        else if (stateInfo.IsName("Shooting Gun"))
+        {
+            print("Current State: Shooting Gun");
+        }
     }
 }
