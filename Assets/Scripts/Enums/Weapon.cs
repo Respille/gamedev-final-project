@@ -1,5 +1,5 @@
 public enum Weapon
 {
-    Blade,
+    Sword,
     Gun
 }

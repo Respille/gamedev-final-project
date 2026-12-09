@@ -1,12 +1,21 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(Animator))]
 public class Player : MonoBehaviour
 {
     public static Player instance;
-    private static readonly Weapon defaultWeapon = Weapon.Blade;
+    private static readonly Weapon defaultWeapon = Weapon.Sword;
+
+    private static readonly int IsHoldingSwordHash = Animator.StringToHash("IsHoldingSword");
+    private static readonly int IsHoldingGunHash = Animator.StringToHash("IsHoldingGun");
+    private static readonly int SwitchToSwordHash = Animator.StringToHash("SwitchToSword");
+    private static readonly int SwitchToGunHash = Animator.StringToHash("SwitchToGun");
+    private static readonly int SwingSwordHash = Animator.StringToHash("SwingSword");
+    private static readonly int ShootGunHash = Animator.StringToHash("ShootGun");
 
     private Weapon currentWeapon;
+    private Animator animator;
 
     public static Weapon GetWeapon()
     {
@@ -32,6 +41,11 @@ public class Player : MonoBehaviour
         instance = this;
     }
 
+    private void Start()
+    {
+        animator = GetComponent<Animator>();
+    }
+
     private void OnDisable()
     {
         instance = null;
@@ -45,18 +59,41 @@ public class Player : MonoBehaviour
         {
             ChangeWeapon();
         }
+
+        if (Mouse.current.leftButton.wasPressedThisFrame)
+        {
+            Attack();
+        }
     }
 
     private void ChangeWeapon()
     {
-        if (currentWeapon == Weapon.Blade)
+        if (currentWeapon == Weapon.Sword)
         {
             currentWeapon = Weapon.Gun;
+            animator.SetTrigger(SwitchToGunHash);
+            animator.SetBool(IsHoldingSwordHash, false);
+            animator.SetBool(IsHoldingGunHash, true);
         }
         else
         {
-            currentWeapon = Weapon.Blade;
+            currentWeapon = Weapon.Sword;
+            animator.SetTrigger(SwitchToSwordHash);
+            animator.SetBool(IsHoldingGunHash, false);
+            animator.SetBool(IsHoldingSwordHash, true);
         }
         EventSystem.InvokeWeaponChange();
+    }
+
+    private void Attack()
+    {
+        if (currentWeapon == Weapon.Sword)
+        {
+            animator.SetTrigger(SwingSwordHash);
+        }
+        else
+        {
+            animator.SetTrigger(ShootGunHash);
+        }
     }
 }
