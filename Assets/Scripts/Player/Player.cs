@@ -44,6 +44,15 @@ public class Player : MonoBehaviour
     private void Start()
     {
         animator = GetComponent<Animator>();
+
+        if (currentWeapon == Weapon.Sword)
+        {
+            ToggleSwordInAnimator();
+        }
+        else
+        {
+            ToggleGunInAnimator();
+        }
     }
 
     private void OnDisable()
@@ -72,15 +81,13 @@ public class Player : MonoBehaviour
         {
             currentWeapon = Weapon.Gun;
             animator.SetTrigger(SwitchToGunHash);
-            animator.SetBool(IsHoldingSwordHash, false);
-            animator.SetBool(IsHoldingGunHash, true);
+            ToggleSwordInAnimator();
         }
         else
         {
             currentWeapon = Weapon.Sword;
             animator.SetTrigger(SwitchToSwordHash);
-            animator.SetBool(IsHoldingGunHash, false);
-            animator.SetBool(IsHoldingSwordHash, true);
+            ToggleGunInAnimator();
         }
         EventSystem.InvokeWeaponChange();
     }
@@ -95,5 +102,17 @@ public class Player : MonoBehaviour
         {
             animator.SetTrigger(ShootGunHash);
         }
+    }
+
+    private void ToggleSwordInAnimator()
+    {
+        animator.SetBool(IsHoldingGunHash, false);
+        animator.SetBool(IsHoldingSwordHash, true);
+    }
+
+    private void ToggleGunInAnimator()
+    {
+        animator.SetBool(IsHoldingGunHash, false);
+        animator.SetBool(IsHoldingSwordHash, true);
     }
 }
