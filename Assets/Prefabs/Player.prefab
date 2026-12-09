@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3614551892774848553}
   - component: {fileID: 6679619212828356765}
   - component: {fileID: 6263554396142508477}
+  - component: {fileID: 419702122604593000}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -100,7 +101,7 @@ CapsuleCollider:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4131659581743384449}
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 13400000, guid: d1fe4cde5fbcd434995fbc66790daac0, type: 2}
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -156,3 +157,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   speed: 5
+--- !u!114 &419702122604593000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4131659581743384449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 419aea316f631e44e922fe7b05f673a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
