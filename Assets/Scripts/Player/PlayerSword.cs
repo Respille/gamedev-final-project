@@ -5,6 +5,9 @@ public class PlayerSword : MonoBehaviour
 {
     public static PlayerSword instance;
     public static new Collider collider; // "new" hides deprecated field collider
+    public static TrailRenderer trail;
+
+    [SerializeField] private TrailRenderer trailRenderer;
 
     private void OnEnable()
     {
@@ -18,11 +21,13 @@ public class PlayerSword : MonoBehaviour
 
         instance = this;
         collider = GetComponent<Collider>();
+        trail = trailRenderer;
     }
 
     private void OnDisable()
     {
         instance = null;
         collider = null;
+        trail = null;
     }
 }
