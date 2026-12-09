@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Collider))]
 public class PlayerSword : MonoBehaviour
 {
-    public static PlayerSword instance;
+    public static PlayerSword Instance { get; private set; }
     public static new Collider collider; // "new" hides deprecated field collider
     public static TrailRenderer trail;
 
@@ -11,22 +11,22 @@ public class PlayerSword : MonoBehaviour
 
     private void OnEnable()
     {
-        if (instance != null)
+        if (Instance != null)
         {
             Debug.LogWarning($"There seems to be more than one {typeof(PlayerSword)} " +
                 $"in the same scene. The original {typeof(PlayerSword)} has been " +
                 "disabled.");
-            instance.gameObject.SetActive(false);
+            Instance.gameObject.SetActive(false);
         }
 
-        instance = this;
+        Instance = this;
         collider = GetComponent<Collider>();
         trail = trailRenderer;
     }
 
     private void OnDisable()
     {
-        instance = null;
+        Instance = null;
         collider = null;
         trail = null;
     }

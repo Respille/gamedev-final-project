@@ -1,4 +1,4 @@
-public enum Orb
+public enum OrbType
 {
     SliceableOrb,
     ShootableOrb

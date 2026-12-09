@@ -297,6 +297,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 6292047529610456118}
     m_Modifications:
     - target: {fileID: 221283536560123814, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 221283536560123814, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.5
       objectReference: {fileID: 0}
@@ -339,6 +343,50 @@ PrefabInstance:
     - target: {fileID: 3988855698620696853, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
       propertyPath: m_Name
       value: Sword
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_MinVertexDistance
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.widthMultiplier
+      value: 2.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.atime0
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.atime1
+      value: 65535
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.ctime0
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.key0.a
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.key1.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.key2.a
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.colorGradient.m_NumAlphaKeys
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].time
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4307234467829568131, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Parameters.widthCurve.m_Curve.Array.data[0].value
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
