@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 419702122604593000}
   - component: {fileID: 7089871914511769695}
   - component: {fileID: 6989087855041112142}
+  - component: {fileID: 8263573775013864690}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -208,6 +209,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRotation
   gunHeight: 0.6
+--- !u!114 &8263573775013864690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4131659581743384449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4179d957690e1e346a3e1e97f5c34884, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BulletShooter
+  bulletPrefab: {fileID: 7269698104797700369, guid: daa51ff52e6c9c14b9a1391d5e9f8e64, type: 3}
+  bulletSpawnPoint: {fileID: 6148449808416788959}
+  bulletSpeed: 1000
 --- !u!1 &5556064887618712728
 GameObject:
   m_ObjectHideFlags: 0
@@ -320,20 +336,48 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2812836610581931591, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3988855698620696853, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
       propertyPath: m_Name
       value: Sword
       objectReference: {fileID: 0}
+    - target: {fileID: 3988855698620696853, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      propertyPath: m_Layer
+      value: 9
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3988855698620696853, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8853095276834721360}
   m_SourcePrefab: {fileID: 100100000, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
 --- !u!4 &906504224039258286 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 221283536560123814, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
   m_PrefabInstance: {fileID: 1118762967371785992}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4097686194003570205 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3988855698620696853, guid: a117e5ae59dd62a4fae0df12f9351cb5, type: 3}
+  m_PrefabInstance: {fileID: 1118762967371785992}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8853095276834721360
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4097686194003570205}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85938d1e4aa374547aea6bb9170e0939, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSword
 --- !u!1001 &8732275240835336652
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -391,6 +435,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}
+--- !u!4 &6148449808416788959 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3205692768893376531, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}
+  m_PrefabInstance: {fileID: 8732275240835336652}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8253812145986697519 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 838839936906604771, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}

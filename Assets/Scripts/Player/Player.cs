@@ -1,4 +1,3 @@
-using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -34,8 +33,9 @@ public class Player : MonoBehaviour
     {
         if (instance != null)
         {
-            Debug.LogWarning("There seems to be more than one Player in the same " +
-                "scene. The original Player has been disabled.");
+            Debug.LogWarning($"There seems to be more than one {typeof(Player)} " +
+                $"in the same scene. The original {typeof(Player)} has been " +
+                "disabled.");
             instance.gameObject.SetActive(false);
         }
 
@@ -64,12 +64,16 @@ public class Player : MonoBehaviour
     private void Update()
     {
         if (Mouse.current == null) return;
-
         if (Mouse.current.rightButton.wasPressedThisFrame)
         {
             ChangeWeapon();
         }
+    }
 
+    // attacking is in LateUpdate to account for changes in player rotation
+    private void LateUpdate()
+    {
+        if (Mouse.current == null) return;
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             Attack();
@@ -117,6 +121,7 @@ public class Player : MonoBehaviour
         animator.SetBool(IsHoldingGunHash, true);
     }
 
+    /*
     private void PrintAnimatorState()
     {
         var stateInfo = animator.GetCurrentAnimatorStateInfo(0);
@@ -129,4 +134,5 @@ public class Player : MonoBehaviour
             print("Current State: Shooting Gun");
         }
     }
+    */
 }
