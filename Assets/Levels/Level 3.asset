@@ -858,461 +858,516 @@ MonoBehaviour:
     floorColor: {r: 0, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 229
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
-    ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.8584906, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 232.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.85882354, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 233
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.2783019, g: 0.4485487, b: 1, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 236.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.2784314, g: 0.4509804, b: 1, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 237
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.09752042, g: 0.7830189, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 240.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.09803922, g: 0.78431374, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 241
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.81000817, g: 0, b: 0.8207547, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 244.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.8117647, g: 0, b: 0.8235294, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 245
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.8018868, g: 0.63866913, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 248.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.8039216, g: 0.6392157, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 249
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0.7169812, b: 0.4691259, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 252.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0.7176471, b: 0.47058824, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 253
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.6981132, g: 0.03894066, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 256.999
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.7019608, g: 0.039215688, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 257
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0.45900154, b: 0.8962264, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 260.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0.4627451, b: 0.8980392, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 261
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0.7830189, b: 0.062001865, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 264.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0, g: 0.78431374, b: 0.0627451, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 265
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.7529412, g: 0, b: 0.69749504, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 268.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.7529412, g: 0, b: 0.69803923, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 269
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.8509804, g: 0.71298933, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 272.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.8509804, g: 0.7137255, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 273
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.6886792, g: 0.040836606, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 276.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.6901961, g: 0.043137256, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 277
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0, g: 0.29267552, b: 0.7254902, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 280.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0, g: 0.29411766, b: 0.7254902, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 281
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.24027455, g: 0.764151, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 284.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.23921569, g: 0.7647059, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 285
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
-    ignoreBackgroundColor: 0
+    floorColor: {r: 0.6415094, g: 0.5285447, b: 0, a: 0}
+    ignoreBackgroundColor: 1
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 288.99
+    backgroundColor: {r: 1, g: 1, b: 1, a: 0}
+    floorColor: {r: 0.6431373, g: 0.5294118, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 289
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
     floorColor: {r: 0, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
+  - beat: 292.99
     backgroundColor: {r: 0, g: 0, b: 0, a: 0}
     floorColor: {r: 0, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 293
+    backgroundColor: {r: 0.5754717, g: 0, b: 0, a: 0}
+    floorColor: {r: 0.8039216, g: 0, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 301
+    backgroundColor: {r: 0, g: 0.029670464, b: 0.8301887, a: 0}
+    floorColor: {r: 0.28773582, g: 0.3146138, b: 1, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 309
+    backgroundColor: {r: 0.18363366, g: 0.4339623, b: 0, a: 0}
+    floorColor: {r: 0.3253619, g: 0.7264151, b: 0.030838363, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 317
+    backgroundColor: {r: 0.5188679, g: 0.31443712, b: 0, a: 0}
+    floorColor: {r: 0.7830189, g: 0.47687617, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 325
+    backgroundColor: {r: 0.5188679, g: 0, b: 0.3949345, a: 0}
+    floorColor: {r: 0.8018868, g: 0, b: 0.6089516, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 333
+    backgroundColor: {r: 0, g: 0.4245283, b: 0.2670137, a: 0}
+    floorColor: {r: 0, g: 0.6698113, b: 0.42400903, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 341
+    backgroundColor: {r: 0.332349, g: 0.4528302, b: 0, a: 0}
+    floorColor: {r: 0.4769844, g: 0.6509434, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 349
+    backgroundColor: {r: 0.5849056, g: 0, b: 0.13012914, a: 0}
+    floorColor: {r: 0.7830189, g: 0, b: 0.17748411, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  - beat: 0
-    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
-    floorColor: {r: 0, g: 0, b: 0, a: 0}
+  - beat: 356
+    backgroundColor: {r: 0.5206627, g: 0, b: 0.58431375, a: 0}
+    floorColor: {r: 0.7663035, g: 0, b: 0.8584906, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
   pulseDuration: 1
   timedPulses:
-  - beat: 0
+  - beat: 1
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 5
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 9
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 13
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 17
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 21
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 25
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 29
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 65
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 97
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 101
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 105
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 109
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 113
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 117
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 121
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 125
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 129
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 133
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 137
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 141
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 145
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 149
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 153
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 157
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 161
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 165
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 169
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 173
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 177
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 181
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 185
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 189
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 193
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 197
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 201
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 205
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 209
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 213
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 217
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 221
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 225
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 226
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 227
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 228
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 229
     backgroundPulse: 0
-    floorPulse: 0
-  - beat: 0
+    floorPulse: 1
+  - beat: 233
     backgroundPulse: 0
-    floorPulse: 0
+    floorPulse: 1
+  - beat: 237
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 241
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 245
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 249
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 253
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 257
+    backgroundPulse: 0
+    floorPulse: 1
+  - beat: 259
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 261
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 263
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 265
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 267
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 269
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 271
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 273
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 275
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 277
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 279
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 281
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 283
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 285
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 287
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 289
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 291
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 293
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 295
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 297
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 299
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 301
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 303
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 305
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 307
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 309
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 311
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 313
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 315
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 317
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 319
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 321
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 323
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 325
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 327
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 329
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 331
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 333
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 335
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 337
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 339
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 341
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 343
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 345
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 347
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 349
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 351
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 353
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 355
+    backgroundPulse: 1
+    floorPulse: 1
