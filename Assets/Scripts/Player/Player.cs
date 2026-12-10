@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Animator))]
 public class Player : MonoBehaviour
 {
-    public static Player instance;
+    public static Player Instance { get; private set; }
     private static readonly Weapon defaultWeapon = Weapon.Sword;
 
     private static readonly int IsHoldingSwordHash = Animator.StringToHash("IsHoldingSword");
@@ -16,35 +16,44 @@ public class Player : MonoBehaviour
 
     private Weapon currentWeapon;
     private Animator animator;
+    private int score;
 
     public static Weapon GetWeapon()
     {
-        if (instance == null) return defaultWeapon;
+        if (Instance == null) return defaultWeapon;
+        return Instance.currentWeapon;
+    }
 
-        return instance.currentWeapon;
+    public static int GetScore()
+    {
+        if (Instance == null) return 0;
+        return Instance.score;
     }
 
     private void Awake()
     {
         currentWeapon = defaultWeapon;
+        score = 0;
     }
 
     private void OnEnable()
     {
-        if (instance != null)
+        if (Instance != null)
         {
             Debug.LogWarning($"There seems to be more than one {typeof(Player)} " +
                 $"in the same scene. The original {typeof(Player)} has been " +
                 "disabled.");
-            instance.gameObject.SetActive(false);
+            Instance.gameObject.SetActive(false);
         }
 
-        instance = this;
+        Instance = this;
+        EventSystem.OrbHitEvent += AddScore;
     }
 
     private void OnDisable()
     {
-        instance = null;
+        Instance = null;
+        EventSystem.OrbHitEvent -= AddScore;
     }
 
     private void Start()
@@ -121,18 +130,9 @@ public class Player : MonoBehaviour
         animator.SetBool(IsHoldingGunHash, true);
     }
 
-    /*
-    private void PrintAnimatorState()
+    private void AddScore(int scoreToAdd)
     {
-        var stateInfo = animator.GetCurrentAnimatorStateInfo(0);
-        if (stateInfo.IsName("Holding Gun"))
-        {
-            print("Current State: Holding Gun");
-        }
-        else if (stateInfo.IsName("Shooting Gun"))
-        {
-            print("Current State: Shooting Gun");
-        }
+        score += scoreToAdd;
+        EventSystem.InvokeScoreChangeEvent();
     }
-    */
 }

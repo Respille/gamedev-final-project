@@ -14,12 +14,15 @@ public class LevelPlayer : MonoBehaviour
     [SerializeField] private List<LevelEntry> levelList;
 
     private bool ongoing = false;
+    private bool isMusicPlaying = false;
     private static readonly float orbSpawnY = 1.5f;
     private int beat;
-    private int lastBeat;
+    private int lastBeat; // final beat in the level
     private readonly Dictionary<string, Level> levelDict = new();
     private readonly Dictionary<int, Orb> orbDict = new(); // maps beat number to orbs
     private double timeSinceLastBeat;
+    private int orbBeat; // beat number for orb spawning
+    private double timeSinceLastOrbBeat;
 
     private void Awake()
     {
@@ -31,6 +34,7 @@ public class LevelPlayer : MonoBehaviour
 
     private void Start()
     {
+        GLI.Reset();
         GLI.CurrentLevel = levelDict[GLI.chosenLevelName];
         beat = 0;
         lastBeat = GLI.CurrentLevel.lastBeat;
@@ -46,13 +50,34 @@ public class LevelPlayer : MonoBehaviour
     {
         if (!ongoing) return;
 
-        ResyncToMusic(GLI.CurrentLevel.beatOffset);
+        // spawn some orbs in advance before the music
+        if (!isMusicPlaying)
+        {
+            timeSinceLastOrbBeat += Time.deltaTime;
+            if (timeSinceLastOrbBeat >= GLI.SecondsPerBeat)
+            {
+                timeSinceLastOrbBeat -= GLI.SecondsPerBeat;
+                orbBeat++;
+                SpawnOrbIfOnOrbBeat();
+            }
+            return;
+        }
+
+        ResyncToMusic();
+        //print($"Orb beat: {orbBeat}, beat: {beat}");
+        //print($"Time since last orb beat: {timeSinceLastOrbBeat}, time since last beat: {timeSinceLastBeat}");
+
+        if (timeSinceLastOrbBeat >= GLI.SecondsPerBeat)
+        {
+            timeSinceLastOrbBeat -= GLI.SecondsPerBeat;
+            orbBeat++;
+            SpawnOrbIfOnOrbBeat();
+        }
 
         if (timeSinceLastBeat >= GLI.SecondsPerBeat)
         {
             timeSinceLastBeat -= GLI.SecondsPerBeat;
             beat++;
-            SpawnOrbIfOnBeat();
             EventSystem.InvokeBeatEvent(beat);
         }
 
@@ -64,9 +89,16 @@ public class LevelPlayer : MonoBehaviour
 
     private void StartLevel()
     {
-        MusicPlayer.Instance.PlaySong(GLI.CurrentLevel.songName, GLI.CurrentLevel.songOffset);
         ongoing = true;
-        timeSinceLastBeat = 0f; // increase this for orbs to spawn earlier
+        timeSinceLastOrbBeat = 0f;
+        Invoke(nameof(StartSong), (float)GLI.CurrentLevel.orbSpawnDuration);
+        
+    }
+
+    private void StartSong()
+    {
+        MusicPlayer.Instance.PlaySong(GLI.CurrentLevel.songName, GLI.CurrentLevel.songOffset);
+        isMusicPlaying = true;
     }
 
     private void SpawnOrb(Orb orb)
@@ -80,7 +112,7 @@ public class LevelPlayer : MonoBehaviour
 
         if (orbObj.TryGetComponent<OrbBehavior>(out OrbBehavior behavior))
         {
-            behavior.targetBeat = beat + 1;
+            behavior.targetBeat = orbBeat;
         }
         else
         {
@@ -88,19 +120,22 @@ public class LevelPlayer : MonoBehaviour
         }
     }
 
-    private void SpawnOrbIfOnBeat()
+    private void SpawnOrbIfOnOrbBeat()
     {
-        if (orbDict.ContainsKey(beat))
+        if (orbDict.ContainsKey(orbBeat))
         {
-            print($"Orb spawned at beat {beat}");
-            SpawnOrb(orbDict[beat]);
+            print($"Orb spawned for beat {orbBeat}");
+            SpawnOrb(orbDict[orbBeat]);
         }
     }
 
-    private void ResyncToMusic(double beatOffset)
+    private void ResyncToMusic()
     {
         double timeElapsed = MusicPlayer.GetTime();
-        timeSinceLastBeat = timeElapsed - beat * GLI.SecondsPerBeat + beatOffset;
+        timeSinceLastBeat = timeElapsed - beat * GLI.SecondsPerBeat
+            + GLI.CurrentLevel.beatOffset;
+        timeSinceLastOrbBeat = timeElapsed + GLI.CurrentLevel.orbSpawnDuration
+            - orbBeat * GLI.SecondsPerBeat + GLI.CurrentLevel.beatOffset;
     }
 
     private void OnEnable()

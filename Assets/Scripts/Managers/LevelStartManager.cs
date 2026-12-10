@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class LevelStartManager : MonoBehaviour
 {
-    [SerializeField] private float startDelay = 3f;
+    [SerializeField] private float startDelay = 2f;
 
     private void Start()
     {

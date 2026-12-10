@@ -1,11 +1,17 @@
 using UnityEngine;
 
+[RequireComponent(typeof(OrbBehavior))]
 public class OrbTrigger : MonoBehaviour
 {
     private bool isHit = false;
+    private OrbBehavior behavior;
 
-    // note: change layer of orb so that it only interacts
-    // with either the sword or a bullet
+    private void Awake()
+    {
+        behavior = GetComponent<OrbBehavior>();
+    }
+
+    // layer of orb means it can only interact with sword or bullet
     private void OnTriggerEnter(Collider other)
     {
         Hit();
@@ -17,6 +23,7 @@ public class OrbTrigger : MonoBehaviour
         if (isHit) return;
 
         isHit = true;
+        EventSystem.InvokeOrbHitEvent(behavior.ScoreValue);
         Destroy(gameObject);
     }
 }

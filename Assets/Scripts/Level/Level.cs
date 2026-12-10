@@ -7,7 +7,9 @@ public class Level : ScriptableObject
     public string songName; // should be a key for Music Player
     public double songOffset;
     public double songBpm;
-    public double beatOffset; // when orbs should spawn compared to the beat
+    [Range(0.1f, 2f)] public double orbSpawnDuration; // orbs spawn this many seconds before the beat
+    [Range(0.1f, 2f)] public double orbHittableDuration; // orbs can be hit for points for this many seconds
+    public double beatOffset; // when orbs should become hittable compared to the beat
     public int lastBeat;
     public TextAsset csv;
     public List<Orb> orbs = new();
