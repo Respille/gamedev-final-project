@@ -14,66 +14,314 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp-Editor::Level
   songName: Level 1
   songOffset: 0
-  songBpm: 105
+  songBpm: 105.1
   orbSpawnDuration: 1.2
   orbHittableDuration: 1.2000000476837158
-  beatOffset: 0
-  lastBeat: 300
+  beatOffset: -0.15
+  lastBeat: 192
   csv: {fileID: 4900000, guid: f97672e62e0899b4bb1916e88c106365, type: 3}
   orbs:
   - beatsFromStart: 1
     type: 1
-    xCoordinate: 0
-    yCoordinate: 0.1
-  - beatsFromStart: 2
-    type: 0
-    xCoordinate: 0.1
-    yCoordinate: 0.1
-  - beatsFromStart: 3
-    type: 1
-    xCoordinate: 0.2
-    yCoordinate: 0.1
-  - beatsFromStart: 4
-    type: 0
-    xCoordinate: 0.3
-    yCoordinate: 0.1
+    xCoordinate: 0.8012911
+    yCoordinate: 0.84915
   - beatsFromStart: 5
     type: 1
-    xCoordinate: 0.4
-    yCoordinate: 0.1
-  - beatsFromStart: 6
-    type: 0
-    xCoordinate: 0.5
-    yCoordinate: 0.1
-  - beatsFromStart: 7
-    type: 1
-    xCoordinate: 0.6
-    yCoordinate: 0.1
-  - beatsFromStart: 8
-    type: 0
-    xCoordinate: 0.7
-    yCoordinate: 0.1
+    xCoordinate: 0.62891567
+    yCoordinate: 0.7874774
   - beatsFromStart: 9
-    type: 1
-    xCoordinate: 0.8
-    yCoordinate: 0.1
-  - beatsFromStart: 10
-    type: 1
-    xCoordinate: 0.9
-    yCoordinate: 0.1
-  - beatsFromStart: 11
     type: 0
-    xCoordinate: 1
-    yCoordinate: 0.1
-  - beatsFromStart: 12
-    type: 1
-    xCoordinate: 0
-    yCoordinate: 0.2
+    xCoordinate: 0.4989898
+    yCoordinate: 0.25227872
   - beatsFromStart: 13
     type: 0
-    xCoordinate: 0.1
-    yCoordinate: 0.2
-  - beatsFromStart: 14
+    xCoordinate: 0.7853548
+    yCoordinate: 0.34683654
+  - beatsFromStart: 17
     type: 1
-    xCoordinate: 0.2
-    yCoordinate: 0.2
+    xCoordinate: 0.8118103
+    yCoordinate: 0.8361357
+  - beatsFromStart: 21
+    type: 1
+    xCoordinate: 0.47440872
+    yCoordinate: 0.96637386
+  - beatsFromStart: 25
+    type: 0
+    xCoordinate: 0.6879554
+    yCoordinate: 0.7614429
+  - beatsFromStart: 29
+    type: 0
+    xCoordinate: 0.6792534
+    yCoordinate: 0.36128044
+  - beatsFromStart: 33
+    type: 1
+    xCoordinate: 0.082205646
+    yCoordinate: 0.2799665
+  - beatsFromStart: 37
+    type: 0
+    xCoordinate: 0.87315965
+    yCoordinate: 0.3787272
+  - beatsFromStart: 39
+    type: 0
+    xCoordinate: 0.751854
+    yCoordinate: 0.3364222
+  - beatsFromStart: 41
+    type: 0
+    xCoordinate: 0.035137102
+    yCoordinate: 0.12658247
+  - beatsFromStart: 45
+    type: 1
+    xCoordinate: 0.22653353
+    yCoordinate: 0.59770054
+  - beatsFromStart: 47
+    type: 1
+    xCoordinate: 0.47211668
+    yCoordinate: 0.52745026
+  - beatsFromStart: 49
+    type: 1
+    xCoordinate: 0.25751197
+    yCoordinate: 0.2601496
+  - beatsFromStart: 53
+    type: 0
+    xCoordinate: 0.165842
+    yCoordinate: 0.22152136
+  - beatsFromStart: 55
+    type: 0
+    xCoordinate: 0.85378295
+    yCoordinate: 0.6702254
+  - beatsFromStart: 57
+    type: 0
+    xCoordinate: 0.7425225
+    yCoordinate: 0.12942567
+  - beatsFromStart: 61
+    type: 1
+    xCoordinate: 0.22029224
+    yCoordinate: 0.13463748
+  - beatsFromStart: 63
+    type: 1
+    xCoordinate: 0.44943368
+    yCoordinate: 0.5302178
+  - beatsFromStart: 66
+    type: 1
+    xCoordinate: 0.5278945
+    yCoordinate: 0.2931907
+  - beatsFromStart: 68
+    type: 1
+    xCoordinate: 0.71503425
+    yCoordinate: 0.20982547
+  - beatsFromStart: 70
+    type: 0
+    xCoordinate: 0.46514508
+    yCoordinate: 0.08084187
+  - beatsFromStart: 72
+    type: 0
+    xCoordinate: 0.9677999
+    yCoordinate: 0.09173329
+  - beatsFromStart: 74
+    type: 1
+    xCoordinate: 0.9487877
+    yCoordinate: 0.61506206
+  - beatsFromStart: 76
+    type: 1
+    xCoordinate: 0.39385962
+    yCoordinate: 0.77437204
+  - beatsFromStart: 78
+    type: 0
+    xCoordinate: 0.20280766
+    yCoordinate: 0.31041425
+  - beatsFromStart: 80
+    type: 0
+    xCoordinate: 0.2246502
+    yCoordinate: 0.5686265
+  - beatsFromStart: 82
+    type: 1
+    xCoordinate: 0.65517807
+    yCoordinate: 0.14432809
+  - beatsFromStart: 84
+    type: 1
+    xCoordinate: 0.9631899
+    yCoordinate: 0.9540727
+  - beatsFromStart: 86
+    type: 0
+    xCoordinate: 0.74693364
+    yCoordinate: 0.27637145
+  - beatsFromStart: 88
+    type: 0
+    xCoordinate: 0.68120307
+    yCoordinate: 0.8539985
+  - beatsFromStart: 90
+    type: 1
+    xCoordinate: 0.799965
+    yCoordinate: 0.15789144
+  - beatsFromStart: 92
+    type: 1
+    xCoordinate: 0.14921188
+    yCoordinate: 0.76695836
+  - beatsFromStart: 94
+    type: 0
+    xCoordinate: 0.5479345
+    yCoordinate: 0.85971546
+  - beatsFromStart: 96
+    type: 0
+    xCoordinate: 0.09784288
+    yCoordinate: 0.58655787
+  - beatsFromStart: 98
+    type: 1
+    xCoordinate: 0.7989713
+    yCoordinate: 0.592675
+  - beatsFromStart: 100
+    type: 0
+    xCoordinate: 0.3509799
+    yCoordinate: 0.8913581
+  - beatsFromStart: 102
+    type: 1
+    xCoordinate: 0.969313
+    yCoordinate: 0.29903403
+  - beatsFromStart: 104
+    type: 0
+    xCoordinate: 0.920027
+    yCoordinate: 0.5932373
+  - beatsFromStart: 106
+    type: 1
+    xCoordinate: 0.90381646
+    yCoordinate: 0.75247484
+  - beatsFromStart: 108
+    type: 0
+    xCoordinate: 0.40342847
+    yCoordinate: 0.09524021
+  - beatsFromStart: 110
+    type: 1
+    xCoordinate: 0.4822713
+    yCoordinate: 0.82011384
+  - beatsFromStart: 112
+    type: 0
+    xCoordinate: 0.1967247
+    yCoordinate: 0.52889246
+  - beatsFromStart: 114
+    type: 1
+    xCoordinate: 0.99970436
+    yCoordinate: 0.4120911
+  - beatsFromStart: 116
+    type: 0
+    xCoordinate: 0.08580758
+    yCoordinate: 0.21615201
+  - beatsFromStart: 118
+    type: 1
+    xCoordinate: 0.20437366
+    yCoordinate: 0.1725967
+  - beatsFromStart: 120
+    type: 0
+    xCoordinate: 0.76966894
+    yCoordinate: 0.23261487
+  - beatsFromStart: 122
+    type: 1
+    xCoordinate: 0.17890662
+    yCoordinate: 0.15076768
+  - beatsFromStart: 124
+    type: 0
+    xCoordinate: 0.7388216
+    yCoordinate: 0.8362884
+  - beatsFromStart: 126
+    type: 1
+    xCoordinate: 0.9580458
+    yCoordinate: 0.5307105
+  - beatsFromStart: 128
+    type: 0
+    xCoordinate: 0.7217027
+    yCoordinate: 0.5701894
+  - beatsFromStart: 132
+    type: 1
+    xCoordinate: 0.8907232
+    yCoordinate: 0.9969724
+  - beatsFromStart: 136
+    type: 1
+    xCoordinate: 0.60375315
+    yCoordinate: 0.047221437
+  - beatsFromStart: 140
+    type: 0
+    xCoordinate: 0.2746919
+    yCoordinate: 0.4651068
+  - beatsFromStart: 144
+    type: 0
+    xCoordinate: 0.3225004
+    yCoordinate: 0.7822287
+  - beatsFromStart: 148
+    type: 1
+    xCoordinate: 0.71870124
+    yCoordinate: 0.71654874
+  - beatsFromStart: 152
+    type: 1
+    xCoordinate: 0.7468525
+    yCoordinate: 0.9488219
+  - beatsFromStart: 156
+    type: 0
+    xCoordinate: 0.020210667
+    yCoordinate: 0.94283426
+  - beatsFromStart: 160
+    type: 0
+    xCoordinate: 0.9599465
+    yCoordinate: 0.6075144
+  - beatsFromStart: 162
+    type: 1
+    xCoordinate: 0.08589339
+    yCoordinate: 0.3262705
+  - beatsFromStart: 164
+    type: 1
+    xCoordinate: 0.68227535
+    yCoordinate: 0.7769036
+  - beatsFromStart: 166
+    type: 0
+    xCoordinate: 0.5676912
+    yCoordinate: 0.5624821
+  - beatsFromStart: 168
+    type: 0
+    xCoordinate: 0.79545164
+    yCoordinate: 0.7010777
+  - beatsFromStart: 170
+    type: 1
+    xCoordinate: 0.43893692
+    yCoordinate: 0.6648304
+  - beatsFromStart: 172
+    type: 1
+    xCoordinate: 0.05684815
+    yCoordinate: 0.8041225
+  - beatsFromStart: 174
+    type: 0
+    xCoordinate: 0.6930709
+    yCoordinate: 0.4815221
+  - beatsFromStart: 176
+    type: 0
+    xCoordinate: 0.13148838
+    yCoordinate: 0.11654959
+  - beatsFromStart: 178
+    type: 1
+    xCoordinate: 0.711735
+    yCoordinate: 0.103294075
+  - beatsFromStart: 180
+    type: 1
+    xCoordinate: 0.009944043
+    yCoordinate: 0.40866107
+  - beatsFromStart: 182
+    type: 0
+    xCoordinate: 0.61953515
+    yCoordinate: 0.74288213
+  - beatsFromStart: 184
+    type: 0
+    xCoordinate: 0.72962713
+    yCoordinate: 0.8723125
+  - beatsFromStart: 186
+    type: 1
+    xCoordinate: 0.119521245
+    yCoordinate: 0.7270506
+  - beatsFromStart: 188
+    type: 1
+    xCoordinate: 0.07174962
+    yCoordinate: 0.95523
+  - beatsFromStart: 190
+    type: 0
+    xCoordinate: 0.886442
+    yCoordinate: 0.95778155
+  - beatsFromStart: 192
+    type: 0
+    xCoordinate: 0.56735414
+    yCoordinate: 0.8709844

@@ -20,20 +20,16 @@ public class PlayerMovement : MonoBehaviour
         if (Keyboard.current == null)
             return;
 
-        if (Keyboard.current.aKey.isPressed ||
-            Keyboard.current.leftArrowKey.isPressed)
+        if (Keyboard.current.aKey.isPressed)
             moveInput.x -= 1f;
 
-        if (Keyboard.current.dKey.isPressed ||
-            Keyboard.current.rightArrowKey.isPressed)
+        if (Keyboard.current.dKey.isPressed)
             moveInput.x += 1f;
 
-        if (Keyboard.current.wKey.isPressed ||
-            Keyboard.current.upArrowKey.isPressed)
+        if (Keyboard.current.wKey.isPressed)
             moveInput.y += 1f;
 
-        if (Keyboard.current.sKey.isPressed ||
-            Keyboard.current.downArrowKey.isPressed)
+        if (Keyboard.current.sKey.isPressed)
             moveInput.y -= 1f;
 
         moveInput = Vector2.ClampMagnitude(moveInput, 1f);

@@ -90,7 +90,7 @@ public class LevelPlayer : MonoBehaviour
     private void StartLevel()
     {
         ongoing = true;
-        timeSinceLastOrbBeat = 0f;
+        timeSinceLastOrbBeat = GLI.CurrentLevel.beatOffset;
         Invoke(nameof(StartSong), (float)GLI.CurrentLevel.orbSpawnDuration);
         
     }
