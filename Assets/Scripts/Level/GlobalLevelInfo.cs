@@ -2,7 +2,7 @@ using UnityEngine;
 
 public static class GlobalLevelInfo
 {
-    public static string chosenLevelName = "Level 3"; // can be changed by user
+    public static string chosenLevelName = "Level 1"; // can be changed by user
     public static double timeElapsed;
     public static bool isMusicPlaying;
     public static Level CurrentLevel

@@ -1,12 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
 using GLI = GlobalLevelInfo;
-using System.Linq;
 
 public class LevelColorChanger : MonoBehaviour
 {
     [SerializeField] private new Camera camera;
     [SerializeField] private Renderer groundRenderer;
+
+    private static readonly float pulseBrightness = 0.15f;
 
     private Color lastBackgroundColor;
     private double lastBackgroundColorTime;
@@ -21,14 +22,28 @@ public class LevelColorChanger : MonoBehaviour
     // index of nextFloorColor in the level's list
     private int floorColorIndex;
 
+    private float backgroundBrightness = 0;
+    private float floorBrightness = 0;
+    private int backgroundPulseIndex = 0;
+    private int floorPulseIndex = 0;
+    private List<double> backgroundPulses;
+    private List<double> floorPulses;
+    // infinity so they don't pulse by default
+    private double currentBackgroundPulseDuration = Mathf.Infinity;
+    private double currentFloorPulseDuration = Mathf.Infinity;
+
+
     private List<ColorEntry> backgroundColors;
     private List<ColorEntry> floorColors;
     private Material groundMaterial;
+    private double pulseDuration;
 
     private void Start()
     {
         groundMaterial = groundRenderer.material;
-        PopulateBackgroundAndFloorColorLists(GLI.CurrentLevel.colors);
+        pulseDuration = GLI.CurrentLevel.pulseDuration;
+        PopulateBackgroundAndFloorColorLists(GLI.CurrentLevel.timedColors);
+        PopulatePulseLists(GLI.CurrentLevel.timedPulses);
         
         lastBackgroundColor = GLI.CurrentLevel.startingBackgroundColor;
         lastBackgroundColorTime = 0;
@@ -66,13 +81,46 @@ public class LevelColorChanger : MonoBehaviour
         //    $"nextBackgroundColorTime: {nextBackgroundColorTime}, " +
         //    $"nextFloorColorTime: {nextFloorColorTime}");
 
+        // background pulse
+        if (backgroundPulseIndex < backgroundPulses.Count)
+        {
+            if (GLI.timeElapsed > backgroundPulses[backgroundPulseIndex])
+            {
+                currentBackgroundPulseDuration = 0;
+                backgroundPulseIndex++;
+            }
+        }
+        if (currentBackgroundPulseDuration < pulseDuration)
+        {
+            backgroundBrightness = Mathf.Lerp(pulseBrightness, 0,
+                (float)(currentBackgroundPulseDuration / pulseDuration));
+            currentBackgroundPulseDuration += Time.deltaTime;
+        }
+
+        // floor pulse
+        if (floorPulseIndex < floorPulses.Count)
+        {
+            if (GLI.timeElapsed > floorPulses[floorPulseIndex])
+            {
+                currentFloorPulseDuration = 0;
+                floorPulseIndex++;
+            }
+        }
+        if (currentFloorPulseDuration < pulseDuration)
+        {
+            floorBrightness = Mathf.Lerp(pulseBrightness, 0,
+                (float)(currentFloorPulseDuration / pulseDuration));
+            currentFloorPulseDuration += Time.deltaTime;
+        }
+
+        // background color
         if (backgroundColorIndex < backgroundColors.Count)
         {
             if (GLI.timeElapsed > nextBackgroundColorTime)
             {
                 lastBackgroundColor = nextBackgroundColor;
                 lastBackgroundColorTime = nextBackgroundColorTime;
-                camera.backgroundColor = lastBackgroundColor;
+                ChangeBackgroundColor(lastBackgroundColor);
 
                 backgroundColorIndex++;
                 if (backgroundColorIndex < backgroundColors.Count) // after incrementing
@@ -80,22 +128,23 @@ public class LevelColorChanger : MonoBehaviour
                     ColorEntry backgroundColorEntry = backgroundColors[backgroundColorIndex];
                     nextBackgroundColor = backgroundColorEntry.color;
                     nextBackgroundColorTime = backgroundColorEntry.timeInSong;
-                    ChangeBackgroundColor();
+                    TransitionBackgroundColor();
                 }
             }
             else
             {
-                ChangeBackgroundColor();
+                TransitionBackgroundColor();
             }
         }
 
+        // floor color
         if (floorColorIndex < floorColors.Count)
         {
             if (GLI.timeElapsed > nextFloorColorTime)
             {
                 lastFloorColor = nextFloorColor;
                 lastFloorColorTime = nextFloorColorTime;
-                groundMaterial.color = lastFloorColor;
+                ChangeFloorColor(lastFloorColor);
 
                 floorColorIndex++;
                 if (floorColorIndex < floorColors.Count) // after incrementing
@@ -103,32 +152,42 @@ public class LevelColorChanger : MonoBehaviour
                     ColorEntry floorColorEntry = floorColors[floorColorIndex];
                     nextFloorColor = floorColorEntry.color;
                     nextFloorColorTime = floorColorEntry.timeInSong;
-                    ChangeFloorColor();
+                    TransitionFloorColor();
                 }
             }
             else
             {
-                ChangeFloorColor();
+                TransitionFloorColor();
             }
         }
     }
 
-    private void ChangeBackgroundColor()
+    private void ChangeBackgroundColor(Color color)
+    {
+        camera.backgroundColor = color.Brighten(backgroundBrightness);
+    }
+
+    private void ChangeFloorColor(Color color)
+    {
+        groundMaterial.color = color.Brighten(floorBrightness);
+    }
+
+    private void TransitionBackgroundColor()
     {
         if (lastBackgroundColorTime == nextBackgroundColorTime) return;
         double elapsed = GLI.timeElapsed - lastBackgroundColorTime;
         double duration = nextBackgroundColorTime - lastBackgroundColorTime;
-        camera.backgroundColor = Color.Lerp(lastBackgroundColor,
-            nextBackgroundColor, (float)(elapsed / duration));
+        ChangeBackgroundColor(Color.Lerp(lastBackgroundColor,
+            nextBackgroundColor, (float)(elapsed / duration)));
     }
 
-    private void ChangeFloorColor()
+    private void TransitionFloorColor()
     {
         if (lastFloorColorTime == nextFloorColorTime) return;
         double elapsed = GLI.timeElapsed - lastFloorColorTime;
         double duration = nextFloorColorTime - lastFloorColorTime;
-        groundMaterial.color = Color.Lerp(lastFloorColor,
-            nextFloorColor, (float)(elapsed / duration));
+        ChangeFloorColor(Color.Lerp(lastFloorColor,
+            nextFloorColor, (float)(elapsed / duration)));
     }
 
     private double BeatToTimeElapsed(float beat)
@@ -159,6 +218,25 @@ public class LevelColorChanger : MonoBehaviour
                     timeInSong = time,
                     color = entry.floorColor
                 });
+            }
+        }
+    }
+
+    private void PopulatePulseLists(List<PulseEntry> pulseEntries)
+    {
+        backgroundPulses = new();
+        floorPulses = new();
+
+        foreach (var entry in pulseEntries)
+        {
+            double time = BeatToTimeElapsed(entry.beat);
+            if (entry.backgroundPulse)
+            {
+                backgroundPulses.Add(time);
+            }
+            if (entry.floorPulse)
+            {
+                floorPulses.Add(time);
             }
         }
     }

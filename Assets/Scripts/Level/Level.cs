@@ -18,6 +18,14 @@ public struct ColorBeatEntry
     public bool ignoreFloorColor;
 }
 
+[System.Serializable]
+public struct PulseEntry
+{
+    public float beat;
+    public bool backgroundPulse;
+    public bool floorPulse;
+}
+
 [CreateAssetMenu(menuName = "Custom/Level")]
 public class Level : ScriptableObject
 {
@@ -32,5 +40,7 @@ public class Level : ScriptableObject
     public List<Orb> orbs = new();
     public Color startingBackgroundColor;
     public Color startingFloorColor;
-    public List<ColorBeatEntry> colors;
+    public List<ColorBeatEntry> timedColors;
+    [Range(0.1f, 2f)] public double pulseDuration;
+    public List<PulseEntry> timedPulses;
 }

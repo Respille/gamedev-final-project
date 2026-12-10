@@ -15,8 +15,8 @@ MonoBehaviour:
   songName: Level 1
   songOffset: 0
   songBpm: 105.1
-  orbSpawnDuration: 1.2
-  orbHittableDuration: 1.2000000476837158
+  orbSpawnDuration: 1
+  orbHittableDuration: 1
   beatOffset: -0.35
   lastBeat: 192
   csv: {fileID: 4900000, guid: f97672e62e0899b4bb1916e88c106365, type: 3}
@@ -326,10 +326,46 @@ MonoBehaviour:
     xCoordinate: 0.7673584
     yCoordinate: 0.40421134
   startingBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
-  backgroundColors:
-  - timeInSong: 0
-    color: {r: 0, g: 0, b: 0, a: 0}
-  - timeInSong: 0
-    color: {r: 0, g: 0, b: 0, a: 0}
   startingFloorColor: {r: 0, g: 0, b: 0, a: 0}
-  floorColors: []
+  timedColors:
+  - beat: 32
+    backgroundColor: {r: 0.3771796, g: 0, b: 0.5377358, a: 1}
+    floorColor: {r: 0.64175445, g: 0, b: 0.9150943, a: 1}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 64
+    backgroundColor: {r: 0.16437425, g: 0.43529412, b: 0, a: 1}
+    floorColor: {r: 0.22845489, g: 0.6037736, b: 0, a: 1}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 96
+    backgroundColor: {r: 0, g: 0.10950795, b: 0.6981132, a: 0}
+    floorColor: {r: 0, g: 0.14870752, b: 0.9528302, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 128
+    backgroundColor: {r: 0, g: 0, b: 0, a: 0}
+    floorColor: {r: 0, g: 0, b: 0, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 160
+    backgroundColor: {r: 0.4739179, g: 0, b: 0.6603774, a: 0}
+    floorColor: {r: 0.6982556, g: 0, b: 0.9716981, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 192
+    backgroundColor: {r: 0.16470589, g: 0.43529412, b: 0, a: 0}
+    floorColor: {r: 0.22745098, g: 0.6039216, b: 0, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  pulseDuration: 0.5
+  timedPulses:
+  - beat: 1
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 5
+    backgroundPulse: 1
+    floorPulse: 1
+  - beat: 9
+    backgroundPulse: 1
+    floorPulse: 1

@@ -469,3 +469,26 @@ MonoBehaviour:
     type: 0
     xCoordinate: 0.21622418
     yCoordinate: 0.79367566
+  startingBackgroundColor: {r: 0, g: 0.1254902, b: 0.83137256, a: 0}
+  startingFloorColor: {r: 0.17254902, g: 0.29411766, b: 0.99215686, a: 0}
+  timedColors:
+  - beat: 64
+    backgroundColor: {r: 0.13492116, g: 0.4433962, b: 0, a: 0}
+    floorColor: {r: 0.19695465, g: 0.6415094, b: 0, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 128
+    backgroundColor: {r: 0.5073791, g: 0, b: 0.6415094, a: 0}
+    floorColor: {r: 0.680511, g: 0, b: 0.8584906, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 192
+    backgroundColor: {r: 0, g: 0.46226418, b: 0.354685, a: 0}
+    floorColor: {r: 0, g: 0.6981132, b: 0.5383754, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
+  - beat: 256
+    backgroundColor: {r: 0.28400373, g: 0.4339623, b: 0, a: 0}
+    floorColor: {r: 0.45911947, g: 0.6981132, b: 0, a: 0}
+    ignoreBackgroundColor: 0
+    ignoreFloorColor: 0
