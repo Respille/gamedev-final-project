@@ -16,12 +16,30 @@ public class MusicPlayer : MonoBehaviour
 
     private AudioSource audioSource;
     private readonly Dictionary<string, AudioClip> songDict = new();
+    private double scheduledStartDspTime; // DSP time is for higher precision
+    private double songStartOffset; // in seconds
 
     public void PlaySong(string songName, float secondsOffset)
     {
         audioSource.clip = songDict[songName];
-        audioSource.time = secondsOffset; // starting time
-        audioSource.Play();
+        songStartOffset = secondsOffset;
+        audioSource.timeSamples = Mathf.RoundToInt(
+            secondsOffset * audioSource.clip.frequency);
+
+        // delay start by a little bit to make sure it loads
+        scheduledStartDspTime = AudioSettings.dspTime + 0.1;
+        audioSource.PlayScheduled(scheduledStartDspTime);
+    }
+
+    public static double GetTime()
+    {
+        if (Instance == null)
+        {
+            Debug.LogWarning("There is no MusicPlayer Instance");
+            return 0f;
+        }
+        return Instance.songStartOffset +
+            System.Math.Max(0.0, AudioSettings.dspTime - Instance.scheduledStartDspTime);
     }
 
     private void Awake()
