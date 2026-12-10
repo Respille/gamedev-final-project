@@ -8,6 +8,13 @@ public struct ColorEntry
     public Color color;
 }
 
+[System.Serializable]
+public struct ColorBeatEntry
+{
+    public float beat;
+    public Color color;
+}
+
 [CreateAssetMenu(menuName = "Custom/Level")]
 public class Level : ScriptableObject
 {
@@ -21,7 +28,7 @@ public class Level : ScriptableObject
     public TextAsset csv;
     public List<Orb> orbs = new();
     public Color startingBackgroundColor;
-    public List<ColorEntry> backgroundColors;
+    public List<ColorBeatEntry> backgroundColors;
     public Color startingFloorColor;
-    public List<ColorEntry> floorColors;
+    public List<ColorBeatEntry> floorColors;
 }

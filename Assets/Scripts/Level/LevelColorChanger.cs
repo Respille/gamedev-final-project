@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 using GLI = GlobalLevelInfo;
+using System.Linq;
 
 public class LevelColorChanger : MonoBehaviour
 {
@@ -27,8 +28,8 @@ public class LevelColorChanger : MonoBehaviour
     private void Start()
     {
         groundMaterial = groundRenderer.material;
-        backgroundColors = GLI.CurrentLevel.backgroundColors;
-        floorColors = GLI.CurrentLevel.floorColors;
+        backgroundColors = ColorBeatListToColorList(GLI.CurrentLevel.backgroundColors);
+        floorColors = ColorBeatListToColorList(GLI.CurrentLevel.floorColors);
         
         lastBackgroundColor = GLI.CurrentLevel.startingBackgroundColor;
         lastBackgroundColorTime = 0;
@@ -129,5 +130,21 @@ public class LevelColorChanger : MonoBehaviour
         double duration = nextFloorColorTime - lastFloorColorTime;
         groundMaterial.color = Color.Lerp(lastFloorColor,
             nextFloorColor, (float)(elapsed / duration));
+    }
+
+    private double BeatToTimeElapsed(float beat)
+    {
+        return beat * GLI.SecondsPerBeat - GLI.CurrentLevel.beatOffset;
+    }
+
+    private ColorEntry ColorBeatEntryToColorEntry(ColorBeatEntry entry)
+    {
+        double time = BeatToTimeElapsed(entry.beat);
+        return new ColorEntry { timeInSong = time, color = entry.color };
+    }
+
+    private List<ColorEntry> ColorBeatListToColorList(List<ColorBeatEntry> colorBeatEntries)
+    {
+        return colorBeatEntries.Select(e => ColorBeatEntryToColorEntry(e)).ToList();
     }
 }
