@@ -6,7 +6,7 @@ public class PlayerRotation : MonoBehaviour
     // Should be set to the y-coordinate of the gun's barrel.
     // The player's rotation is affected by this to make sure
     // the gun shoots in the right direction.
-    [SerializeField] private float gunHeight = 0.6f;
+    [SerializeField] private float gunHeight = 1.866f;
     private Camera mainCamera;
 
     private void Start()
