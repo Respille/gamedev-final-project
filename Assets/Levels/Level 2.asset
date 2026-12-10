@@ -492,3 +492,5 @@ MonoBehaviour:
     floorColor: {r: 0.45911947, g: 0.6981132, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
+  pulseDuration: 0.5
+  timedPulses: []

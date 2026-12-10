@@ -808,3 +808,5 @@ MonoBehaviour:
   startingBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
   startingFloorColor: {r: 0, g: 0, b: 0, a: 0}
   timedColors: []
+  pulseDuration: 0.5
+  timedPulses: []

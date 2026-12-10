@@ -358,13 +358,13 @@ MonoBehaviour:
     floorColor: {r: 0.22745098, g: 0.6039216, b: 0, a: 0}
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
-  pulseDuration: 0.5
+  pulseDuration: 1
   timedPulses:
   - beat: 1
     backgroundPulse: 1
-    floorPulse: 1
+    floorPulse: 0
   - beat: 5
-    backgroundPulse: 1
+    backgroundPulse: 0
     floorPulse: 1
   - beat: 9
     backgroundPulse: 1

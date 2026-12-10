@@ -7,7 +7,7 @@ public class LevelColorChanger : MonoBehaviour
     [SerializeField] private new Camera camera;
     [SerializeField] private Renderer groundRenderer;
 
-    private static readonly float pulseBrightness = 0.15f;
+    private static readonly float pulseBrightness = 0.1f;
 
     private Color lastBackgroundColor;
     private double lastBackgroundColorTime;
