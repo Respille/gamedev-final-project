@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8529628224265465778}
   - component: {fileID: 374271460650491828}
   - component: {fileID: 7705830056706017571}
+  - component: {fileID: 1891520903662079211}
   m_Layer: 6
   m_Name: Shootable Orb
   m_TagString: Untagged
@@ -125,3 +126,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 368ace00680273642a5d98d605f830ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbTrigger
+--- !u!114 &1891520903662079211
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8089416444650689849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52915974b21383147a3b563ed890da60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OrbBehavior
+  targetBeat: 0

@@ -15,6 +15,7 @@ MonoBehaviour:
   songName: Level 1
   songOffset: 0
   songBpm: 105
+  beatOffset: 0
   lastBeat: 300
   csv: {fileID: 4900000, guid: f97672e62e0899b4bb1916e88c106365, type: 3}
   orbs:

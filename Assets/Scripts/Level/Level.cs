@@ -5,8 +5,9 @@ using UnityEngine;
 public class Level : ScriptableObject
 {
     public string songName; // should be a key for Music Player
-    public float songOffset;
-    public float songBpm;
+    public double songOffset;
+    public double songBpm;
+    public double beatOffset; // when orbs should spawn compared to the beat
     public int lastBeat;
     public TextAsset csv;
     public List<Orb> orbs = new();

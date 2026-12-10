@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using GLI = GlobalLevelInfo;
 
 public class LevelPlayer : MonoBehaviour
 {
@@ -13,15 +14,11 @@ public class LevelPlayer : MonoBehaviour
     [SerializeField] private List<LevelEntry> levelList;
 
     private bool ongoing = false;
-    private bool justStarted = false;
-    private static readonly string chosenLevelName = "Level 1"; // change later
     private static readonly float orbSpawnY = 1.5f;
-    private Level currentLevel;
-    private double secondsPerBeat;
     private int beat;
     private int lastBeat;
     private readonly Dictionary<string, Level> levelDict = new();
-    private Dictionary<int, Orb> orbDict = new(); // maps beat number to orbs
+    private readonly Dictionary<int, Orb> orbDict = new(); // maps beat number to orbs
     private double timeSinceLastBeat;
 
     private void Awake()
@@ -34,12 +31,11 @@ public class LevelPlayer : MonoBehaviour
 
     private void Start()
     {
-        currentLevel = levelDict[chosenLevelName];
-        secondsPerBeat = 1 / currentLevel.songBpm * 60;
+        GLI.CurrentLevel = levelDict[GLI.chosenLevelName];
         beat = 0;
-        lastBeat = currentLevel.lastBeat;
+        lastBeat = GLI.CurrentLevel.lastBeat;
 
-        foreach (Orb orb in currentLevel.orbs)
+        foreach (Orb orb in GLI.CurrentLevel.orbs)
         {
             // assumes only one orb spawns per beat
             orbDict[orb.beatsFromStart] = orb;
@@ -50,30 +46,26 @@ public class LevelPlayer : MonoBehaviour
     {
         if (!ongoing) return;
 
-        if (justStarted)
-        {
-            SpawnOrbIfOnBeat(); // spawn orb at beat 0
-            justStarted = false;
-        }
-        else
-        {
-            //timeSinceLastBeat += Time.deltaTime;
-            ResyncToMusic();
-        }
+        ResyncToMusic(GLI.CurrentLevel.beatOffset);
 
-        if (timeSinceLastBeat >= secondsPerBeat)
+        if (timeSinceLastBeat >= GLI.SecondsPerBeat)
         {
-            timeSinceLastBeat -= secondsPerBeat;
+            timeSinceLastBeat -= GLI.SecondsPerBeat;
             beat++;
             SpawnOrbIfOnBeat();
+            EventSystem.InvokeBeatEvent(beat);
+        }
+
+        if (beat > lastBeat)
+        {
+            ongoing = false; // level complete
         }
     }
 
     private void StartLevel()
     {
-        MusicPlayer.Instance.PlaySong(currentLevel.songName, currentLevel.songOffset);
+        MusicPlayer.Instance.PlaySong(GLI.CurrentLevel.songName, GLI.CurrentLevel.songOffset);
         ongoing = true;
-        justStarted = true;
         timeSinceLastBeat = 0f; // increase this for orbs to spawn earlier
     }
 
@@ -84,7 +76,16 @@ public class LevelPlayer : MonoBehaviour
         float normZ = orb.yCoordinate;
         Vector3 pos = GroundInfoManager.GetCoordsFromNormalized(normX, normZ);
         pos.y = orbSpawnY;
-        Instantiate(prefab, pos, Quaternion.identity);
+        GameObject orbObj = Instantiate(prefab, pos, Quaternion.identity);
+
+        if (orbObj.TryGetComponent<OrbBehavior>(out OrbBehavior behavior))
+        {
+            behavior.targetBeat = beat + 1;
+        }
+        else
+        {
+            Debug.LogWarning("Orb has no behavior script attached");
+        }
     }
 
     private void SpawnOrbIfOnBeat()
@@ -96,10 +97,10 @@ public class LevelPlayer : MonoBehaviour
         }
     }
 
-    private void ResyncToMusic()
+    private void ResyncToMusic(double beatOffset)
     {
         double timeElapsed = MusicPlayer.GetTime();
-        timeSinceLastBeat = timeElapsed - beat * secondsPerBeat - 0.15;
+        timeSinceLastBeat = timeElapsed - beat * GLI.SecondsPerBeat + beatOffset;
     }
 
     private void OnEnable()

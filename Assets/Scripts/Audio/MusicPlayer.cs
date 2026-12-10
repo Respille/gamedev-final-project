@@ -19,11 +19,11 @@ public class MusicPlayer : MonoBehaviour
     private double scheduledStartDspTime; // DSP time is for higher precision
     private double songStartOffset; // in seconds
 
-    public void PlaySong(string songName, float secondsOffset)
+    public void PlaySong(string songName, double secondsOffset)
     {
         audioSource.clip = songDict[songName];
         songStartOffset = secondsOffset;
-        audioSource.timeSamples = Mathf.RoundToInt(
+        audioSource.timeSamples = Mathf.RoundToInt((float)
             secondsOffset * audioSource.clip.frequency);
 
         // delay start by a little bit to make sure it loads

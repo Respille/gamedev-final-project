@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 3651832710493913436}
   - component: {fileID: 4969690901597263628}
   - component: {fileID: 8613666978675116862}
+  - component: {fileID: 4116795475627576103}
   m_Layer: 8
   m_Name: Sliceable Orb
   m_TagString: Untagged
@@ -125,3 +126,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 368ace00680273642a5d98d605f830ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbTrigger
+--- !u!114 &4116795475627576103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3601503373954986429}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52915974b21383147a3b563ed890da60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OrbBehavior
