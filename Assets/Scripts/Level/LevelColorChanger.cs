@@ -28,8 +28,7 @@ public class LevelColorChanger : MonoBehaviour
     private void Start()
     {
         groundMaterial = groundRenderer.material;
-        backgroundColors = ColorBeatListToColorList(GLI.CurrentLevel.backgroundColors);
-        floorColors = ColorBeatListToColorList(GLI.CurrentLevel.floorColors);
+        PopulateBackgroundAndFloorColorLists(GLI.CurrentLevel.colors);
         
         lastBackgroundColor = GLI.CurrentLevel.startingBackgroundColor;
         lastBackgroundColorTime = 0;
@@ -137,14 +136,30 @@ public class LevelColorChanger : MonoBehaviour
         return beat * GLI.SecondsPerBeat - GLI.CurrentLevel.beatOffset;
     }
 
-    private ColorEntry ColorBeatEntryToColorEntry(ColorBeatEntry entry)
+    private void PopulateBackgroundAndFloorColorLists(List<ColorBeatEntry> colorBeatEntries)
     {
-        double time = BeatToTimeElapsed(entry.beat);
-        return new ColorEntry { timeInSong = time, color = entry.color };
-    }
+        backgroundColors = new();
+        floorColors = new();
 
-    private List<ColorEntry> ColorBeatListToColorList(List<ColorBeatEntry> colorBeatEntries)
-    {
-        return colorBeatEntries.Select(e => ColorBeatEntryToColorEntry(e)).ToList();
+        foreach (var entry in colorBeatEntries)
+        {
+            double time = BeatToTimeElapsed(entry.beat);
+            if (!entry.ignoreBackgroundColor)
+            {
+                backgroundColors.Add(new ColorEntry
+                {
+                    timeInSong = time,
+                    color = entry.backgroundColor
+                });
+            }
+            if (!entry.ignoreFloorColor)
+            {
+                floorColors.Add(new ColorEntry
+                {
+                    timeInSong = time,
+                    color = entry.floorColor
+                });
+            }
+        }
     }
 }

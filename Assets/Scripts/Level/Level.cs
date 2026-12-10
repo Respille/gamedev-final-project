@@ -12,7 +12,10 @@ public struct ColorEntry
 public struct ColorBeatEntry
 {
     public float beat;
-    public Color color;
+    public Color backgroundColor;
+    public Color floorColor;
+    public bool ignoreBackgroundColor;
+    public bool ignoreFloorColor;
 }
 
 [CreateAssetMenu(menuName = "Custom/Level")]
@@ -28,7 +31,6 @@ public class Level : ScriptableObject
     public TextAsset csv;
     public List<Orb> orbs = new();
     public Color startingBackgroundColor;
-    public List<ColorBeatEntry> backgroundColors;
     public Color startingFloorColor;
-    public List<ColorBeatEntry> floorColors;
+    public List<ColorBeatEntry> colors;
 }
