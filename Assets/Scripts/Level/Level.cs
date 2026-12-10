@@ -1,6 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
 
+[System.Serializable]
+public struct ColorEntry
+{
+    public double timeInSong;
+    public Color color;
+}
+
 [CreateAssetMenu(menuName = "Custom/Level")]
 public class Level : ScriptableObject
 {
@@ -13,4 +20,8 @@ public class Level : ScriptableObject
     public int lastBeat;
     public TextAsset csv;
     public List<Orb> orbs = new();
+    public Color startingBackgroundColor;
+    public List<ColorEntry> backgroundColors;
+    public Color startingFloorColor;
+    public List<ColorEntry> floorColors;
 }

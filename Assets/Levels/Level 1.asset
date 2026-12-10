@@ -325,3 +325,11 @@ MonoBehaviour:
     type: 0
     xCoordinate: 0.7673584
     yCoordinate: 0.40421134
+  startingBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+  backgroundColors:
+  - timeInSong: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  - timeInSong: 0
+    color: {r: 0, g: 0, b: 0, a: 0}
+  startingFloorColor: {r: 0, g: 0, b: 0, a: 0}
+  floorColors: []

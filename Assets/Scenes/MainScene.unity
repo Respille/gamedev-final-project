@@ -903,6 +903,52 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 293e318ac09c87846a3524e4e55953df, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponText
+--- !u!1 &748461802
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 748461804}
+  - component: {fileID: 748461803}
+  m_Layer: 0
+  m_Name: LevelColorChanger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &748461803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748461802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e741896ee03edc47a0da3099a633d18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelColorChanger
+  camera: {fileID: 330585545}
+  groundRenderer: {fileID: 1535839639}
+--- !u!4 &748461804
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 748461802}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &757081267
 GameObject:
   m_ObjectHideFlags: 0
@@ -1100,6 +1146,11 @@ Transform:
 --- !u!1 &1535839636 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7162449969923902037, guid: f595b0fc35f37684e965e035491b4eaa, type: 3}
+  m_PrefabInstance: {fileID: 319448616549136744}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &1535839639 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 8732845220917880540, guid: f595b0fc35f37684e965e035491b4eaa, type: 3}
   m_PrefabInstance: {fileID: 319448616549136744}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1576255767
@@ -1702,6 +1753,7 @@ SceneRoots:
   - {fileID: 832575519}
   - {fileID: 359634931}
   - {fileID: 1943329692}
+  - {fileID: 748461804}
   - {fileID: 778981208}
   - {fileID: 1862342676}
   - {fileID: 29214014}

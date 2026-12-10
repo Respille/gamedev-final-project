@@ -805,3 +805,19 @@ MonoBehaviour:
     type: 1
     xCoordinate: 0.34645808
     yCoordinate: 0.47254202
+  startingBackgroundColor: {r: 0, g: 0, b: 0, a: 0}
+  backgroundColors:
+  - timeInSong: 5
+    color: {r: 1, g: 0, b: 0, a: 0}
+  - timeInSong: 10
+    color: {r: 0.17022514, g: 1, b: 0, a: 0}
+  - timeInSong: 15
+    color: {r: 0.8660095, g: 1, b: 0, a: 0}
+  startingFloorColor: {r: 0, g: 0, b: 0, a: 0}
+  floorColors:
+  - timeInSong: 3
+    color: {r: 0.95662296, g: 1, b: 0, a: 0}
+  - timeInSong: 6
+    color: {r: 1, g: 0, b: 0, a: 0}
+  - timeInSong: 9
+    color: {r: 0.29647502, g: 1, b: 0.13679248, a: 0}
