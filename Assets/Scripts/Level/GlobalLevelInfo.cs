@@ -1,8 +1,9 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public static class GlobalLevelInfo
 {
-    public static string chosenLevelName = "Level 3"; // can be changed by user
+    public static string chosenLevelName = "Level 1"; // can be changed by user
     public static double timeElapsed;
     public static bool isMusicPlaying;
     public static Level CurrentLevel
@@ -38,6 +39,13 @@ public static class GlobalLevelInfo
             _secondsPerBeat = value;
         }
     }
+
+    public static readonly HashSet<string> validLevelNames = new()
+    {
+        "Level 1",
+        "Level 2",
+        "Level 3"
+    };
 
     private static Level _currentLevel;
     private static double _secondsPerBeat;

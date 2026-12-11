@@ -6,12 +6,12 @@ public class LevelStartManager : MonoBehaviour
 
     private void Start()
     {
-        EventSystem.InvokeLevelEnter();
+        EventSystem.InvokeLevelEnterEvent();
         Invoke(nameof(InvokeLevelStart), startDelay);
     }
 
     private void InvokeLevelStart()
     {
-        EventSystem.InvokeLevelStart();
+        EventSystem.InvokeLevelStartEvent();
     }
 }

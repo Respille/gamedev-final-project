@@ -103,7 +103,7 @@ public class Player : MonoBehaviour
             animator.SetTrigger(SwitchToSwordHash);
             ToggleSwordInAnimator();
         }
-        EventSystem.InvokeWeaponChange();
+        EventSystem.InvokeWeaponChangeEvent();
     }
 
     private void Attack()

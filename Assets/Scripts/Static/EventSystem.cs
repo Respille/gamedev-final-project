@@ -8,18 +8,21 @@ public static class EventSystem
     public static event UnityAction<int> BeatEvent; // so stuff can sync to song beats
     public static event UnityAction<int> OrbHitEvent;
     public static event UnityAction ScoreChangeEvent;
+    public static event UnityAction PauseEvent;
+    public static event UnityAction UnpauseEvent;
+    public static event UnityAction LevelCompleteEvent;
 
-    public static void InvokeLevelEnter()
+    public static void InvokeLevelEnterEvent()
     {
         LevelEnterEvent?.Invoke();
     }
 
-    public static void InvokeLevelStart()
+    public static void InvokeLevelStartEvent()
     {
         LevelStartEvent?.Invoke();
     }
 
-    public static void InvokeWeaponChange()
+    public static void InvokeWeaponChangeEvent()
     {
         WeaponChangeEvent?.Invoke();
     }
@@ -37,5 +40,20 @@ public static class EventSystem
     public static void InvokeScoreChangeEvent()
     {
         ScoreChangeEvent?.Invoke();
+    }
+
+    public static void InvokePauseEvent()
+    {
+        PauseEvent?.Invoke();
+    }
+
+    public static void InvokeUnpauseEvent()
+    {
+        UnpauseEvent?.Invoke();
+    }
+
+    public static void InvokeLevelCompleteEvent()
+    {
+        LevelCompleteEvent?.Invoke();
     }
 }

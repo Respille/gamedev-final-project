@@ -359,13 +359,4 @@ MonoBehaviour:
     ignoreBackgroundColor: 0
     ignoreFloorColor: 0
   pulseDuration: 1
-  timedPulses:
-  - beat: 1
-    backgroundPulse: 1
-    floorPulse: 0
-  - beat: 5
-    backgroundPulse: 0
-    floorPulse: 1
-  - beat: 9
-    backgroundPulse: 1
-    floorPulse: 1
+  timedPulses: []

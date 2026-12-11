@@ -25,6 +25,6 @@ public class ScoreText : MonoBehaviour
 
     private void UpdateText()
     {
-        text.SetText($"Score: {Player.GetScore()}");
+        text.SetText($"{Player.GetScore()}");
     }
 }

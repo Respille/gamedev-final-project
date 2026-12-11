@@ -21,6 +21,8 @@ public class MusicPlayer : MonoBehaviour
 
     public void PlaySong(string songName, double secondsOffset)
     {
+        audioSource.Stop();
+        audioSource.loop = false;
         audioSource.clip = songDict[songName];
         songStartOffset = secondsOffset;
         audioSource.timeSamples = Mathf.RoundToInt((float)
@@ -29,6 +31,19 @@ public class MusicPlayer : MonoBehaviour
         // delay start by a little bit to make sure it loads
         scheduledStartDspTime = AudioSettings.dspTime + 0.1;
         audioSource.PlayScheduled(scheduledStartDspTime);
+    }
+
+    public void PlayLoop(string songName)
+    {
+        audioSource.Stop();
+        audioSource.loop = true;
+        audioSource.clip = songDict[songName];
+        audioSource.Play();
+    }
+
+    public void StopPlaying()
+    {
+        audioSource.Stop();
     }
 
     public static double GetTime()
@@ -62,6 +77,7 @@ public class MusicPlayer : MonoBehaviour
             print($"{nameof(MusicPlayer)} already exists, destroying new instance");
             Destroy(gameObject);
         }
+        transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
     }
 
