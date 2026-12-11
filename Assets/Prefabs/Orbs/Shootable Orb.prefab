@@ -126,6 +126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 368ace00680273642a5d98d605f830ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OrbTrigger
+  orbHitParticlesPrefab: {fileID: 104829970813648393, guid: 387c911a232c9b24ea3fe70dd891ee3f, type: 3}
 --- !u!114 &1891520903662079211
 MonoBehaviour:
   m_ObjectHideFlags: 0

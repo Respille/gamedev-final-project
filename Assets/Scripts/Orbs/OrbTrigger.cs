@@ -5,6 +5,7 @@ public class OrbTrigger : MonoBehaviour
 {
     private bool isHit = false;
     private OrbBehavior behavior;
+    [SerializeField] private GameObject orbHitParticlesPrefab;
 
     private void Awake()
     {
@@ -24,6 +25,7 @@ public class OrbTrigger : MonoBehaviour
 
         isHit = true;
         EventSystem.InvokeOrbHitEvent(behavior.ScoreValue);
+        Instantiate(orbHitParticlesPrefab, transform.position, transform.rotation);
         Destroy(gameObject);
     }
 }
