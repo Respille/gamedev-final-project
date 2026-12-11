@@ -72,7 +72,7 @@ public class Player : MonoBehaviour
 
     private void Update()
     {
-        if (Mouse.current == null) return;
+        if (GlobalLevelInfo.paused || Mouse.current == null) return;
         if (Mouse.current.rightButton.wasPressedThisFrame)
         {
             ChangeWeapon();
@@ -82,7 +82,7 @@ public class Player : MonoBehaviour
     // attacking is in LateUpdate to account for changes in player rotation
     private void LateUpdate()
     {
-        if (Mouse.current == null) return;
+        if (GlobalLevelInfo.paused || Mouse.current == null) return;
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             Attack();

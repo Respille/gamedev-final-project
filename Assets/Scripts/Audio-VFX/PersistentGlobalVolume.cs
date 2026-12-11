@@ -36,6 +36,7 @@ public class PersistentGlobalVolume : MonoBehaviour
         {
             print($"{nameof(PersistentGlobalVolume)} already exists, destroying new instance");
             Destroy(gameObject);
+            return;
         }
         transform.SetParent(null);
         DontDestroyOnLoad(gameObject);

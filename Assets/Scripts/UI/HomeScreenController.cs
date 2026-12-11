@@ -16,7 +16,8 @@ public class HomeScreenController : MonoBehaviour
     [SerializeField] private GameObject levelSelectScreen;
     [SerializeField] private GameObject settingsScreen;
     [SerializeField] private GameObject exitModal;
-    [SerializeField] private AudioMixer audioMixer;
+    [SerializeField] private LevelSelectScreen levelSelectScript;
+    [SerializeField] private SettingsScreen settingsScreenScript;
 
     public void GoToTitleScreen()
     {
@@ -67,34 +68,20 @@ public class HomeScreenController : MonoBehaviour
         LoadLevel("Level 3");
     }
 
-    public void SetBrightness(float brightness)
-    {
-        PersistentGlobalVolume.SetBrightness(brightness);
-        PlayerPrefs.SetFloat("Brightness", brightness);
-    }
-
-    public void SetVolume(float volume)
-    {
-        if (volume == 0)
-        {
-            volume = 0.0001f;
-        }
-        else
-        {
-            volume /= 100;
-        }
-        audioMixer.SetFloat("MasterVolume", Mathf.Log10(volume) * 20);
-        PlayerPrefs.SetFloat("Volume", volume);
-    }
-
     private void Start()
     {
         ChangeScreenTo(startingScreen);
         MusicPlayer.Instance.PlayLoop("Menu Music");
+        settingsScreenScript.InitializeSettings();
     }
 
     private void ChangeScreenTo(Screen screen)
     {
+        if (screen == Screen.LevelSelectScreen)
+        {
+            levelSelectScript.UpdateHighScoreTexts();
+        }
+
         titleScreen.SetActive(screen == Screen.TitleScreen);
         levelSelectScreen.SetActive(screen == Screen.LevelSelectScreen);
         settingsScreen.SetActive(screen == Screen.SettingsScreen);

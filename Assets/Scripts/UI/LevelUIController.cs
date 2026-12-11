@@ -42,6 +42,8 @@ public class LevelUIController : MonoBehaviour
     public void Unpause()
     {
         HideModals();
+        Time.timeScale = 1f;
+        GlobalLevelInfo.paused = false;
         EventSystem.InvokeUnpauseEvent();
     }
 

@@ -17,8 +17,7 @@ public class PlayerMovement : MonoBehaviour
     {
         moveInput = Vector2.zero;
 
-        if (Keyboard.current == null)
-            return;
+        if (GlobalLevelInfo.paused || Keyboard.current == null) return;
 
         if (Keyboard.current.aKey.isPressed)
             moveInput.x -= 1f;

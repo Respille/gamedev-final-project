@@ -17,6 +17,8 @@ public class PlayerRotation : MonoBehaviour
 
     private void Update()
     {
+        if (GlobalLevelInfo.paused || Mouse.current == null) return;
+
         Vector2 mousePosition = Mouse.current.position.ReadValue();
         Ray ray = mainCamera.ScreenPointToRay(mousePosition);
         float gunHeight = bulletSpawnPoint.position.y;

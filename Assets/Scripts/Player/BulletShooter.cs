@@ -11,7 +11,7 @@ public class BulletShooter : MonoBehaviour
     // and also to make sure the player is in gun mode
     private void LateUpdate()
     {
-        if (Mouse.current == null) return;
+        if (GlobalLevelInfo.paused || Mouse.current == null) return;
         if (Mouse.current.leftButton.wasPressedThisFrame &&
             Player.GetWeapon() == Weapon.Gun)
         {

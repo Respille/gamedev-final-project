@@ -17,6 +17,7 @@ public class MusicPlayer : MonoBehaviour
     private AudioSource audioSource;
     private readonly Dictionary<string, AudioClip> songDict = new();
     private double scheduledStartDspTime; // DSP time is for higher precision
+    private double dspTimePausedAt;
     private double songStartOffset; // in seconds
 
     public void PlaySong(string songName, double secondsOffset)
@@ -44,6 +45,19 @@ public class MusicPlayer : MonoBehaviour
     public void StopPlaying()
     {
         audioSource.Stop();
+    }
+
+    private void Pause()
+    {
+        audioSource.Pause();
+        dspTimePausedAt = AudioSettings.dspTime;
+    }
+
+    private void Unpause()
+    {
+        audioSource.UnPause();
+        double durationPaused = AudioSettings.dspTime - dspTimePausedAt;
+        scheduledStartDspTime += durationPaused; // to adjust for the pause
     }
 
     public static double GetTime()
@@ -76,9 +90,12 @@ public class MusicPlayer : MonoBehaviour
         {
             print($"{nameof(MusicPlayer)} already exists, destroying new instance");
             Destroy(gameObject);
+            return;
         }
         transform.SetParent(null);
         DontDestroyOnLoad(gameObject);
+        EventSystem.PauseEvent += Pause;
+        EventSystem.UnpauseEvent += Unpause;
     }
 
     private void OnDisable()
@@ -87,5 +104,7 @@ public class MusicPlayer : MonoBehaviour
         {
             Instance = null;
         }
+        EventSystem.PauseEvent -= Pause;
+        EventSystem.UnpauseEvent -= Unpause;
     }
 }

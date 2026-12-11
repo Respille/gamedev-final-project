@@ -58,7 +58,7 @@ public class LevelPlayer : MonoBehaviour
 
     private void Update()
     {
-        if (!ongoing) return;
+        if (!ongoing || GLI.paused) return;
 
         // spawn some orbs in advance before the music
         if (!GLI.isMusicPlaying)
@@ -94,6 +94,7 @@ public class LevelPlayer : MonoBehaviour
         if (beat > lastBeat)
         {
             ongoing = false; // level complete
+            Invoke(nameof(LevelComplete), 2f);
         }
     }
 
@@ -141,10 +142,17 @@ public class LevelPlayer : MonoBehaviour
 
     private void ResyncToMusic()
     {
+        if (GLI.paused) return;
         GLI.timeElapsed = MusicPlayer.GetTime();
         timeSinceLastBeat = GLI.timeElapsed - beat * GLI.SecondsPerBeat
             + GLI.CurrentLevel.beatOffset;
         timeSinceLastOrbBeat = GLI.timeElapsed + GLI.CurrentLevel.orbSpawnDuration
             - orbBeat * GLI.SecondsPerBeat + GLI.CurrentLevel.beatOffset;
+    }
+
+    private void LevelComplete()
+    {
+        GLI.UpdateCurrentLevelHighScore();
+        EventSystem.InvokeLevelCompleteEvent();
     }
 }

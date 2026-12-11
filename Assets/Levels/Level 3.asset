@@ -17,7 +17,7 @@ MonoBehaviour:
   songBpm: 170
   orbSpawnDuration: 0.800000011920929
   orbHittableDuration: 0.800000011920929
-  beatOffset: -0.6
+  beatOffset: -0.55
   lastBeat: 356
   csv: {fileID: 4900000, guid: ab864695f40eeb04da8a0cf0126d1c39, type: 3}
   orbs:
