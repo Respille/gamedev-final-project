@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &222851477052813032
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7740631573328500833}
+  m_Layer: 0
+  m_Name: StaticBulletSpawnPointCopy
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7740631573328500833
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 222851477052813032}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.6, y: 0.36600006, z: 1.3510001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4829015401831572086}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4131659581743384449
 GameObject:
   m_ObjectHideFlags: 0
@@ -40,6 +71,7 @@ Transform:
   m_Children:
   - {fileID: 6292047529610456118}
   - {fileID: 8808101781841798183}
+  - {fileID: 4829015401831572086}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &8959763202828182125
@@ -161,7 +193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04889d806e627ca458f1c774177bfcd7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  speed: 5
+  speed: 10
 --- !u!114 &419702122604593000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -208,7 +240,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d85428f6a4c7fc4458e2b276c506288a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerRotation
-  gunHeight: 0.6
+  bulletSpawnPoint: {fileID: 7740631573328500833}
+  distanceThreshold: 4
 --- !u!114 &8263573775013864690
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -222,8 +255,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BulletShooter
   bulletPrefab: {fileID: 7269698104797700369, guid: daa51ff52e6c9c14b9a1391d5e9f8e64, type: 3}
-  bulletSpawnPoint: {fileID: 6148449808416788959}
+  bulletSpawnPoint: {fileID: 7740631573328500833}
   bulletSpeed: 1000
+--- !u!1 &4201492112195505065
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4829015401831572086}
+  m_Layer: 0
+  m_Name: (Util)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4829015401831572086
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4201492112195505065}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 7740631573328500833}
+  m_Father: {fileID: 1809390159446118415}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5556064887618712728
 GameObject:
   m_ObjectHideFlags: 0
@@ -455,11 +520,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}
---- !u!4 &6148449808416788959 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3205692768893376531, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}
-  m_PrefabInstance: {fileID: 8732275240835336652}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &8253812145986697519 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 838839936906604771, guid: 6a30a250c38cee949970ce3433ad062a, type: 3}
