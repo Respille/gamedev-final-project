@@ -49,6 +49,7 @@ public class LevelUIController : MonoBehaviour
 
     public void GoToHomeScreen()
     {
+        Time.timeScale = 1f; // in case we are going home from the pause menu
         HomeScreenController.startingScreen = HomeScreenController.Screen.LevelSelectScreen;
         SceneManager.LoadScene("HomeScreen");
     }
